@@ -11,7 +11,6 @@
 
 ![Followers](https://img.shields.io/github/followers/anuragbhonsle?color=000000&style=for-the-badge&label=FOLLOWERS)
 ![Stars](https://img.shields.io/github/stars/anuragbhonsle?color=000000&style=for-the-badge&label=STARS)
-[![Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-000000?style=for-the-badge&labelColor=555555)](https://anuragbhonsle.vercel.app/)
 [![Resume](https://img.shields.io/badge/VIEW-RESUME-000000?style=for-the-badge&labelColor=555555)](https://anuragbhonsle.vercel.app/Anurag_Bhonsle_Full_Stack_Developer.pdf)
 
 ---
