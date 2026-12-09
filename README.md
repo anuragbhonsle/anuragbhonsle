@@ -39,6 +39,7 @@
 
 ### Database & Infrastructure
 
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white)
 
@@ -48,6 +49,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=white)
 
 ---
 
@@ -70,10 +72,6 @@ Descriptions:
 - **Starune** – Starune helps you check if the sky is clear enough for stargazing at your location.
 
 ---
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Source+Code+Pro&size=20&duration=3000&pause=1000&color=8C8989&width=700&lines=Feel+free+to+reach+out+for+opportunities!" />
-</a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anurag-bhonsle">
